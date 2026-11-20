@@ -45,7 +45,7 @@
     
     \bfseries\vspace{0.05cm}
     %Energetic and passionate about Computer Science looking for an internship in Machine Learning
-Master MVA student at ENS Paris-Saclay and engineering student at École des Ponts,\\ working on machine learning for time series and biosignals.\\ \vspace{0.05cm} {\normalfont Seeking a 6-month research internship from April 2027.}\\ \vspace{0.1cm} % Looking for a 5-month AI Internship starting in March 2026
+Master MVA student at ENS Paris-Saclay and engineering student at École des Ponts,\\ working on deep learning and foundation models, mostly for time series.\\ \vspace{0.05cm} {\normalfont Seeking a 6-month research internship from April 2027.}\\ \vspace{0.1cm} % Looking for a 5-month AI Internship starting in March 2026
 \end{center}
 \begin{center}
 
@@ -99,14 +99,14 @@ Master MVA student at ENS Paris-Saclay and engineering student at École des Pon
 
 {\bf Research Intern, Université du Québec à Montréal} \raisebox{0.2ex}{\scriptsize \textbullet} {\em  \hspace{1em} Montréal, Canada} \hfill {\em March 2026 -- July 2026} 
 \begin{itemize}
-    \item Decoded in-game attentional engagement from the EEG of 26 players (Ubisoft La Forge data) with Prof. Mounir Boukadoum; first-author paper submitted to IEEE ISCAS 2027.
-    \item Designed a pipeline combining multivariate empirical mode decomposition, time-frequency analysis and Riemannian geometry (macro-F1 = 0.76, leave-one-subject-out), on par with an EEG-Conformer; \href{https://github.com/luchocomputor/flow-state-uqam}{code open-sourced on GitHub}.
-    \item Ran control analyses (ICA, eye-tracking-verified labels, permutation tests, self-supervised probes) showing that the decodable signal is a play-vs-rest arousal shift.
+    \item Trained and benchmarked models decoding attentional engagement from the EEG of 26 players (Ubisoft La Forge data) on unseen players, with Prof. Mounir Boukadoum; first-author paper at IEEE ISCAS 2027 (submitted).
+    \item Built a pipeline (time-frequency and Riemannian features, macro-F1 = 0.76) on par with or above deep learning baselines (EEGNet, EfficientNet, EEG-Conformer) and a self-supervised encoder; \href{https://github.com/luchocomputor/flow-state-uqam}{code open-sourced on GitHub}.
+    \item Showed with control analyses (eye-tracking, permutation tests, self-supervised probes) that the models exploited a shortcut, a play-vs-rest shift, rather than the target state; second paper in preparation.
 \end{itemize}
 
 {\bf Machine Learning Intern, Caisse des Dépôts} \raisebox{0.2ex}{\scriptsize \textbullet} {\em  \hspace{1em} Paris, France} \hfill {\em June 2025 -- Dec. 2025} 
 \begin{itemize}
-    \item In a systematic equity team (EUR~2bn AUM), implemented a LambdaMART learning-to-rank model selecting countries within an emerging-market universe, replacing a neural ListMLE baseline and optimising NDCG directly.
+    \item In a systematic equity team (EUR~2bn AUM), developed a LambdaMART learning-to-rank model selecting countries within an emerging-market universe, replacing a neural ListMLE baseline and optimising NDCG directly.
     \item Engineered the financial features (momentum, volatility, FX-equity correlation, drawdowns) and a purged, embargoed temporal cross-validation ruling out look-ahead bias.
 \end{itemize}
 
@@ -141,12 +141,12 @@ Master MVA student at ENS Paris-Saclay and engineering student at École des Pon
 \begin{rSection}{PROJECTS \& COMPETITIONS}
 \renewcommand{\arraystretch}{1.3}
 \vspace{0.1cm}
-{\bf Martha, AI Stylist App (personal project)} \hfill {\em 2025 -- 2026}\\
-Native iOS app (22k lines, SwiftUI, Supabase) that digitises a wardrobe and suggests outfits with vision-language models.
+{\bf EEG-to-Image Challenge, Meta FAIR Brain \& AI x Alljoined} \hfill {\em 2026}\\
+Finding the image a person sees from one second of EEG, on unseen subjects: fine-tuned the REVE EEG foundation model (transformer) to predict DINOv2 embeddings with a contrastive loss, and built ensembles under an inference-time budget. Main problems: cross-subject generalisation, noisy trials, local validation vs. sealed leaderboard.
 
 \vspace{0.1cm}
-{\bf Medical Data Challenge, QRT} \hfill {\em 2025}\\
-Survival prediction for leukaemia patients, with Institut Gustave Roussy; IPCW C-index of 0.755 (public leaderboard).
+{\bf Martha, AI Stylist App (personal project)} \hfill {\em 2025 -- 2026}\\
+Native iOS app (22k lines, SwiftUI, Supabase) that digitises a wardrobe and suggests outfits with vision-language models.
 
 \vspace{0.1cm}
 {\bf Hackathon, Mistral AI x Alan} \hfill {\em 2024}\\

@@ -1,6 +1,6 @@
 # CV
 
-Louis Almairac — Master MVA (ENS Paris-Saclay) and École des Ponts. Machine learning for time series and biosignals.
+Louis Almairac — Master MVA (ENS Paris-Saclay) and École des Ponts. Deep learning and foundation models, mostly for time series.
 
 [**Download the PDF**](cv.pdf)
 
